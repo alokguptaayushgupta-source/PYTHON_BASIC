@@ -23,3 +23,94 @@ for i in number:
     if i==37:
         print(i)
         break
+
+
+p = 9
+if p%10==0:
+    print(100-p)
+else:
+    print(100-((10-(p%10))+p))
+
+
+m =3
+n=10
+o = 0 
+p = 0
+for i in range(1,n+1):
+    if i%m==0:
+        o += i
+    if i%m!=0:
+        p += i
+print(p-o)
+
+
+i = 7
+print(i//10)
+
+
+accounts = [[1,2,3],[3,2,1]]
+for i in accounts:
+    total = 0
+    for j in i:
+        total += j
+    print(total)
+
+nums = [2,5,1,3,4,7]
+n = len(nums)
+first = nums[:n//2]
+print(first)
+
+
+candies = [2,3,5,1,3]
+value = 0 
+n = max(candies)
+print(n)
+
+
+command = "G()(al)"
+command = command.replace("()","o")
+command = command.replace("(al)","al")
+command = command.replace("G","G")
+
+print(command)
+
+
+operations = ["X++","++X","--X","X--"]
+X = 0
+for i in operations:
+    if(i=="++X"):
+        X += 1
+    elif(i=="X++"):
+        X += 1
+    elif(i=="--X"):
+        X -= 1
+    else:
+        X -= 1
+print(X)
+
+
+n = []
+nums = [0,2,1,5,3,4]
+for i in nums:
+    n.append([nums[i]])
+    print(i)
+
+
+
+grid = [[1,1,0,0],[0,0,1,0],[0,0,1,0],[0,0,0,1]]
+m = len(grid)
+n = len(grid[0])
+row = [0] * m
+col = [0] * n
+for i in range(m):
+    for j in range(n):
+        if grid[i][j] == 1:
+            row[i] += 1
+            col[j] +=1
+val = 0
+for i in range(m):
+    for j in range(n):
+        if grid[i][j] == 1:
+            if row[i] > 1 or col[j] > 1:
+                val += 1
+print(val)
