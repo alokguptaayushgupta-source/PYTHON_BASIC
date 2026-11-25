@@ -11,8 +11,9 @@ d = type(c) # Class <str>
 print(d)
 
 d = "38"
-e = type(d)
-print(e)
+f = float(d)
+e = type(f)
+print(f)
 
 e = "30.4"
 f = float(e)

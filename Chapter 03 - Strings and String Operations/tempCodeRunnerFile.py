@@ -1,3 +1,5 @@
-name = "Alokgupta"
+b = '''alok is not
+good boy but 
+also not bad boy'''
 
-print(name[0:4])
+print(b)

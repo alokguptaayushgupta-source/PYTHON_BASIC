@@ -4,3 +4,4 @@ def one_n(n):
     one_n(n-1)
     print(n)
 one_n(9)
+

@@ -114,3 +114,22 @@ for i in range(m):
             if row[i] > 1 or col[j] > 1:
                 val += 1
 print(val)
+
+
+
+name = "anuj"
+if name =="alok" or "alo":
+    print("lol")
+else:
+    print("chol")
+
+
+
+n = 18
+i = n
+while i >= 5:
+    n=n-n%5
+    break
+while n>=5:
+    print(n)
+    n = n-5

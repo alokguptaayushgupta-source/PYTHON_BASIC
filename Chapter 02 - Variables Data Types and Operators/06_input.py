@@ -1,5 +1,5 @@
-b = input("Enter number 2: ")
-
+a = input("Enter number 2: ")
+b = input("Enter number 3: ")
 print("Number a is: ", a)
 print("Number b is: ", b)
 print("sum is", a + b)
