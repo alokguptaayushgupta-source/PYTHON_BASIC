@@ -1,8 +1,7 @@
-n = 18
-i = n
-while i >= 5:
-    n=n-n%5
-    break
-while n>=5:
-    print(n)
-    n = n-5
+
+n = int(input())
+print("*",end="")
+for i in range(1,n):
+    print(i , end="")
+    if n != i:
+        print("*",end="")

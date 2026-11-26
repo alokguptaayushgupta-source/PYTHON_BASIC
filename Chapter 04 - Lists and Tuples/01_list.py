@@ -2,7 +2,7 @@ A = ["alok","ananya","299839","ayush"]
 
 print(A[1])
 
-A[2]="ananya" # Unlike string lists are mutable.
+A="ananya" # Unlike string lists are mutable.
 
 print(A[2])
 

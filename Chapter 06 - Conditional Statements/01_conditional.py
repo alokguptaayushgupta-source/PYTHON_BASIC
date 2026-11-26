@@ -1,6 +1,6 @@
 A = int(input("Enter your age: "))
 
-if(A>=18):
+if A>=18:
     print("you are above the age of consent")
 
 else:

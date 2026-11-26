@@ -133,3 +133,12 @@ while i >= 5:
 while n>=5:
     print(n)
     n = n-5
+
+
+
+n = int(input())
+print("*",end="")
+for i in range(1,n):
+    print(i , end="")
+    if n != i:
+        print("*",end="")
