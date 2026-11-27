@@ -1,7 +1,12 @@
+n = 28
+m = 1
+i = 2
 
-n = int(input())
-print("*",end="")
-for i in range(1,n):
-    print(i , end="")
-    if n != i:
-        print("*",end="")
+while i*i<=n:
+    if n % i == 0:
+        m += i
+        r = n // i
+        if r != i:
+            m += r
+    i += 1 
+print(m)
