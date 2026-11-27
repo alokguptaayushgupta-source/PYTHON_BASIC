@@ -137,6 +137,34 @@ developer.daily_routine()
 
 <p align="center">
   <i>"Code is not just about writing instructions. It's about transforming ideas into reality."</i>
+<<<<<<< HEAD
+=======
+</p>
+
+---
+
+## 🌐 CONNECT WITH MY JOURNEY
+
+<p align="center">
+  <a href="https://github.com/alokguptaayushgupta-source">
+    <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,50:00F7FF,100:8A2BE2&height=130&section=footer&animation=twinkling"/>
+</p>
+
+<h3 align="center">🐍 CODE • CREATE • CONQUER • REPEAT 🚀</h3>
+
+<p align="center">
+  <b>Designed with passion ❤️ by Alok Gupta</b>
+</p>
+
+<p align="center">
+  <sub>Every line of code is a step towards something extraordinary.</sub>
+</p>k Gupta**
+>>>>>>> 84f419fe0fa5fbcaea93ffc0eba7754fbeb99ca3
 </p>
 
 ---
