@@ -10,3 +10,10 @@ while i*i<=n:
             m += r
     i += 1 
 print(m)
+
+
+
+s = "aman"
+print(id(s))
+print(s.upper())
+print(id(s))

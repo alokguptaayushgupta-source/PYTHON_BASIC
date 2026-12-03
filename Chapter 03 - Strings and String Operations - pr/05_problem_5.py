@@ -12,4 +12,4 @@ print(letter)
 
 letter = "Dear Alok Your startup is nice Thanks"
 
-print(letter.replace,("Alpna")) # in that (.replace) dose not work bcz this is letter not srting.
+print(letter.replace,("Ananya")) # in that (.replace) dose not work bcz this is letter not srting.
