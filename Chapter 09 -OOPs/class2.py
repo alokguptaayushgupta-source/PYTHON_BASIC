@@ -3,8 +3,8 @@ class student:
 
     def __init__(delf):
         delf.name ='Alok'
-        delf.roll_no=178
-        delf.marks=90
+        delf.roll_no=154
+        delf.marks=99
 
     def data(delf):
         print("my name is : ", delf.name)

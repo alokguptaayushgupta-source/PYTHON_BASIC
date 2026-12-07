@@ -142,3 +142,39 @@ for i in range(1,n):
     print(i , end="")
     if n != i:
         print("*",end="")
+
+def is_prime(n):
+  if n <= 1:
+    return False
+
+  divisor_count = 0
+  for i in range(1, n + 1):
+    if n % i == 0:
+      divisor_count += 1
+
+  return divisor_count == 2
+
+
+num = int(input("Enter a number: "))
+is_prime_num = is_prime(num)
+print(f"The number is prime or not : {is_prime_num}")
+
+
+
+i = 6
+print(i++ + ++i + ++i)
+
+
+
+name = "Alok"
+if name == "Anuj" or "Aman":
+    print("lolo")
+else:
+    print("colo")
+
+x = 121344
+num = str(x)
+print(num[::-1])
+
+a = "GreeksForGreeks"
+print('"'+ a +'"')
